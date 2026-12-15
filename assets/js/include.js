@@ -5,6 +5,7 @@
   var page = location.pathname.split('/').pop() || 'index.html';
   if (page.indexOf('.') === -1) page += '.html';
   if (page === 'home-name-left.html') page = 'index.html';
+  if (page.indexOf('blog-') === 0) page = 'blog.html';
   // Highlight the top-level menu item for the current page (its dropdown parent if it sits in a submenu).
   function markCurrent(root) {
     root.querySelectorAll('nav.main a').forEach(function (a) {
