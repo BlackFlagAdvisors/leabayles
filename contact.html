@@ -283,6 +283,10 @@ h1 em, h2 em, h3 em, .bigline em, .script em, .hero-card h1 em, .phero h1 em { f
 .callout { background:#C75D7F; box-shadow:0 14px 36px rgba(199,93,127,.30); }
 .callout .big { color:#fff; }
 .callout .small { color:#FFF1F5; }
+.phero.meadow::before { background: linear-gradient(90deg, rgba(20,34,14,.66), rgba(20,34,14,.50) 45%, rgba(20,34,14,0) 66%); }
+.phero.meadow img { filter: none; }
+@media (min-width: 901px) { .phero.meadow .txt { right: 42%; } }
+@media (max-width: 900px) { .phero.meadow::before { background: linear-gradient(180deg, rgba(20,34,14,.68), rgba(20,34,14,.5) 26%, rgba(20,34,14,0) 46%); } .phero.meadow .txt { justify-content: flex-start; padding-top: 28px; } }
 </style>
 </head>
 <body>
@@ -305,7 +309,7 @@ h1 em, h2 em, h3 em, .bigline em, .script em, .hero-card h1 em, .phero h1 em { f
 </svg>
 <header class="top" data-include="partials/header.html"><div class="wrap" data-placeholder></div></header>
 <main id="top">
-<section class="phero pale"><img src="assets/images/c1481a8fcd2e.jpg" alt="" style="object-position:50% 50%;"><div class="glow"></div>
+<section class="phero meadow"><img src="assets/images/contact-blue-flowers.jpg" alt="Lea in a blue skirt, leaning down to a meadow of blue wildflowers" style="object-position:72% 45%;">
 <div class="txt"><h1>Contact Lea</h1></div></section><section class="band sec cream"><svg class="wv" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#FBF8F1" d="M0 30C240 64 500 56 740 30s470-28 700 6V80H0Z"/></svg><div class="wrap"><div class="cbox"><address><svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>P.O. Box 204<br>Philomath, OR 97370<br><br>Office: <a href="tel:5419292605">541-929-2605</a><br>Mobile: <a href="tel:5417606378">541-760-6378</a><br><br>Email: <a href="mailto:Lea@LeaBayles.com">Lea@LeaBayles.com</a></address><form class="cform" onsubmit="return false" aria-label="Contact form">
   <div class="two2"><label><span>First Name <small>(required)</small></span><input type="text" autocomplete="given-name"></label><label><span>Last Name <small>(required)</small></span><input type="text" autocomplete="family-name"></label></div>
   <label><span>Email <small>(required)</small></span><input type="email" autocomplete="email"></label>
