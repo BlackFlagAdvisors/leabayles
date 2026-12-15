@@ -18,7 +18,15 @@ jobs:
         with:
           role-to-assume: arn:aws:iam::692725354465:role/github-s3-deploy
           aws-region: us-east-2
+      # Upload every file with "no-cache", so browsers check for a newer version
+      # each time instead of showing an old saved copy after an update.
       - name: Upload site to S3
+        run: >
+          aws s3 cp . s3://blackflagadvisors-${{ github.event.repository.name }}
+          --recursive --cache-control "no-cache"
+          --exclude ".git/*" --exclude ".github/*" --exclude "README.md"
+      # Remove files from S3 that were deleted from the repo.
+      - name: Remove deleted files
         run: >
           aws s3 sync . s3://blackflagadvisors-${{ github.event.repository.name }}
           --delete --exclude ".git/*" --exclude ".github/*" --exclude "README.md"
